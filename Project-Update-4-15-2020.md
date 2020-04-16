@@ -1,10 +1,12 @@
-Darkhorse is a clone of Kitsap County’s Land Information System (LIS). Fundamentally, the administration and collection of property tax is a complex business. Each county has a different set of rules and institutional business processes to consider. This means that every county has a slightly different tax administration system. These customizations may not seem that important as taxes have been collected consistently for most of human history; But they have a big impact on operating costs, employee happiness, and the County’s ability to provide a high-quality service to the public.
+Darkhorse is a clone of Kitsap County’s Land Information System (LIS).
+
+Fundamentally, the administration and collection of property tax is a complex business. Each county has a different set of rules and institutional business processes to consider. This means that every county has a slightly different tax administration system. These customizations may not seem that important as taxes have been collected consistently for most of human history; But they have a big impact on operating costs, employee happiness, and the County’s ability to provide a high-quality service to the public.
 
 If you’re familiar with software development you’ll enjoy this read on internal politics on the Microsoft Excel team in the mid-1990’s: https://www.joelonsoftware.com/2001/10/14/in-defense-of-not-invented-here-syndrome/
 
 For everyone else the key point is this:
 
-If it’s a core business function — do it yourself, no matter what.
+**If it’s a core business function — do it yourself, no matter what.**
 
 Pick your core business competencies and goals, and do those in house. If you’re a software company, writing excellent code is how you’re going to succeed. Go ahead and outsource the company cafeteria and the CD-ROM duplication. If you’re a pharmaceutical company, write software for drug research, but don’t write your own accounting package. If you’re a web accounting service, write your own accounting package, but don’t try to create your own magazine ads. If you have customers, never outsource customer service.
 
