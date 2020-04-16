@@ -23,4 +23,4 @@ To directly address this problem Darkhorse was created as a minimum risk pathway
 
 Because we are retaining the same database, the software customizations and integrations that have been built over the lifetime of LIS will continue to work without interruption when Darkhorse goes live. There won’t be a migration to perform and if necessary, the existing LIS desktop application will continue working as a fall back.
 
-We are developing Darkhorse from the start out in the open. If you want to see what work is being done or check on the status of our efforts, you can review the code, bugs, and Kanban board for yourself on Github.
+We are developing Darkhorse from the start out in the open. If you want to see what work is being done or check on the status of our efforts, you can review the code, bugs, and Kanban board for yourself here on Github.
